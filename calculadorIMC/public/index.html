@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<head>
+    <title>Ejemplo API REST en NodeJS</title>
+    <link rel="stylesheet" href="styles.css">
+    <script type="module" src="main.js"></script>
+</head>
+<body>
+    <main> 
+        <div class="elEstilo">
+            <h1>Almacenamiento y calculo de IMCs</h1>
+            <!– la informacion se codificarán en tuplas clave=valor separadas por '&' –>
+            <form id="imcForm">
+                <table>
+                    <caption>Calculadora Online</caption>
+                    <tbody>
+                        <tr>
+                            <td>Peso</td>
+                            <td><input type="text" value="60.5" id="elPeso" required></td>
+                        </tr>
+                        <tr>
+                            <td>Estatura</td>
+                            <td> <input type="text" value="1.7" id="laEstatura" required></td>
+                        </tr>                
+                        <tr>
+                            <td>Acción:</td> 
+                            <td> 
+                                <select name="" id="laAccion">
+                                    <option value="calcular">Calcular</option>
+                                    <option value="historial">Historial</option>
+                                </select>  
+                            </td>
+                        </tr>      
+                        <tr>
+                            <td colspan="2"><input type="submit"  value="Enviar"></td>              
+                        </tr>                                 
+                    </tbody>
+                </table>  
+                <textarea id="laRespuesta" cols="50" rows="10"></textarea>                        
+            </form>
+        </div>
+    </main>
+    <footer> 
+        <hr>    
+        Fuente propia para el curso de Estructura de Datos 1 en la Universidad Autónoma de Occidente
+    </footer>
+</body>
+</html>
+
+
